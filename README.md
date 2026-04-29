@@ -3,7 +3,7 @@
 ## Clone repo này
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Jye-a-dev/template_VanillaPhpBaseLavarel_server
 ```
 
 Template khởi tạo cho backend REST API bằng PHP thuần theo hướng module rõ ràng, dùng:
